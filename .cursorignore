@@ -1,0 +1,57 @@
+# Secrets & credentials — never read by AI
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+
+# Cloud credentials
+.aws/credentials
+.aws/config
+gcloud/
+.config/gcloud/
+
+# Auth & token files
+*.token
+.netrc
+.npmrc
+.pypirc
+
+# Database dumps (may contain sensitive data)
+*.sql.gz
+*.dump
+
+# Build artifacts (large, rarely useful for AI context)
+.next/
+dist/
+build/
+out/
+.turbo/
+.cache/
+
+# Dependencies (too large, AI should not read these)
+node_modules/
+.pnp/
+.pnp.js
+
+# Package lock files (noisy, low signal)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE artifacts
+.idea/
+*.iml

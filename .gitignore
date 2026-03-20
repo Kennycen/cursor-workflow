@@ -1,0 +1,24 @@
+# Node / JS / full-stack app artifacts
+node_modules/
+.next/
+dist/
+build/
+out/
+.turbo/
+.cache/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+
+# Logs & coverage
+*.log
+coverage/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
